@@ -1,0 +1,294 @@
+{
+  "miniatures": [
+    {
+      "pkgName": "/tmp/tmppvax2efp/loaded-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmppvax2efp/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmppvax2efp/loaded-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpv8_9jo90/latest-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpv8_9jo90/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpv8_9jo90/latest-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmp6k1s45t5/branch-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmp6k1s45t5/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmp6k1s45t5/branch-package",
+      "loaded": true
+    },
+    {
+      "pkgName": "test-pkg-v1",
+      "domain": "file:///tmp/tmp716x7rio/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmp716x7rio/deps/pkg-v1",
+      "loaded": true
+    },
+    {
+      "pkgName": "test-pkg-latest",
+      "domain": "file:///tmp/tmp716x7rio/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmp716x7rio/deps/pkg-latest",
+      "loaded": true
+    },
+    {
+      "pkgName": "package-a",
+      "domain": "file:///tmp/tmpuvqcwu2g/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmpuvqcwu2g/pkg-a",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmp0k9jjci7/loaded-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmp0k9jjci7/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmp0k9jjci7/loaded-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpevzuyaob/latest-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpevzuyaob/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpevzuyaob/latest-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpw927y3hi/branch-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpw927y3hi/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpw927y3hi/branch-package",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmpasrokfqm/loaded-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpasrokfqm/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpasrokfqm/loaded-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmputr5ahbz/latest-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmputr5ahbz/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmputr5ahbz/latest-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmp92balt7q/branch-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmp92balt7q/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmp92balt7q/branch-package",
+      "loaded": true
+    },
+    {
+      "pkgName": "loaded-pkg",
+      "domain": "file:///tmp/tmpwvv69a1j/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmpwvv69a1j/loaded",
+      "loaded": true
+    },
+    {
+      "pkgName": "test-package",
+      "domain": "file:///tmp/tmp_0osujns/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmp_0osujns/pkg-def-test",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmpnt_20y1x/symlink-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpnt_20y1x/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpnt_20y1x/symlink-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "custom-package",
+      "domain": "file:///tmp/tmpyri827yb/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmpyri827yb/custom-pkg",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmpo96fln0a/constraint-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpo96fln0a/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpo96fln0a/constraint-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpw05v8pgg/loaded-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpw05v8pgg/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpw05v8pgg/loaded-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmp8puoljhu/latest-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmp8puoljhu/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmp8puoljhu/latest-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmp6vzl6mdx/branch-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmp6vzl6mdx/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmp6vzl6mdx/branch-package",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmpjmtp9vr8/loaded-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpjmtp9vr8/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpjmtp9vr8/loaded-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpg2d1styc/latest-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpg2d1styc/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpg2d1styc/latest-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpgtnwdldz/branch-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpgtnwdldz/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpgtnwdldz/branch-package",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmpmqijkjmp/versioned-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpmqijkjmp/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpmqijkjmp/versioned-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpunysye3g/latest-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpunysye3g/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpunysye3g/latest-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpswwkvz_i/branch-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpswwkvz_i/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpswwkvz_i/branch-package",
+      "loaded": true
+    },
+    {
+      "pkgName": "test-dep1",
+      "domain": "file:///tmp/tmplfuwk0yx/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmplfuwk0yx/deps/dep1",
+      "loaded": true
+    },
+    {
+      "pkgName": "test-dep2",
+      "domain": "file:///tmp/tmplfuwk0yx/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmplfuwk0yx/deps/dep2",
+      "loaded": true
+    },
+    {
+      "pkgName": "test-pkg",
+      "domain": "file:///tmp/tmpy9u5sani/package-repo",
+      "repoName": null,
+      "branch": "main",
+      "localDir": "/tmp/tmpy9u5sani/legacy-pkg",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmpohmjwi1x/constraint-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpohmjwi1x/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpohmjwi1x/constraint-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpkecnehuj/versioned-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpkecnehuj/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpkecnehuj/versioned-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmpqm_jkllo/latest-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpqm_jkllo/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpqm_jkllo/latest-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    },
+    {
+      "pkgName": "/tmp/tmp366cpyxe/branch-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmp366cpyxe/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmp366cpyxe/branch-package",
+      "loaded": true
+    },
+    {
+      "pkgName": "/tmp/tmpqwsv1206/constraint-package",
+      "domain": "file:/",
+      "repoName": "//tmp/tmpqwsv1206/package-repo",
+      "branch": "main",
+      "localDir": "/tmp/tmpqwsv1206/constraint-package",
+      "loaded": true,
+      "version": "packages/test-package/1.0.0"
+    }
+  ]
+}

@@ -8,6 +8,34 @@ from pathlib import Path
 from git import Repo
 
 
+@pytest.fixture(autouse=True)
+def configure_git():
+    """Configure git for tests."""
+    # Save current config
+    old_name = os.environ.get("GIT_AUTHOR_NAME")
+    old_email = os.environ.get("GIT_AUTHOR_EMAIL")
+    
+    # Set test config
+    os.environ["GIT_AUTHOR_NAME"] = "Test User"
+    os.environ["GIT_AUTHOR_EMAIL"] = "test@example.com"
+    os.environ["GIT_COMMITTER_NAME"] = "Test User"
+    os.environ["GIT_COMMITTER_EMAIL"] = "test@example.com"
+    
+    yield
+    
+    # Restore config
+    if old_name is not None:
+        os.environ["GIT_AUTHOR_NAME"] = old_name
+    else:
+        os.environ.pop("GIT_AUTHOR_NAME", None)
+    if old_email is not None:
+        os.environ["GIT_AUTHOR_EMAIL"] = old_email
+    else:
+        os.environ.pop("GIT_AUTHOR_EMAIL", None)
+    os.environ.pop("GIT_COMMITTER_NAME", None)
+    os.environ.pop("GIT_COMMITTER_EMAIL", None)
+
+
 @pytest.fixture
 def temp_dir():
     """Create a temporary directory for tests."""
@@ -75,24 +103,4 @@ def package_repo(temp_dir):
     return repo_path
 
 
-@pytest.fixture
-def gitdbs_config(temp_dir):
-    """Create a gitdbs configuration file."""
-    config_dir = temp_dir / ".miniature"
-    config_dir.mkdir()
-
-    config_file = config_dir / "gitdbs.json"
-    config_file.write_text(
-        '''[
-    {
-        "name": "test-repo",
-        "description": "Test repository",
-        "db-repo": "https://github.com/test/repo",
-        "local_path": "'''
-        + str(temp_dir / "local-repos" / "test-repo")
-        + """"
-    }
-]"""
-    )
-
-    return str(config_file)
+# gitdbs_config fixture is deprecated - miniature now uses cache system

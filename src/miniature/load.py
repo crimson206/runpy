@@ -175,7 +175,6 @@ def load_pkgs_from_file(
     config_file: str,
     package_names: Optional[List[str]] = None,
     clean: bool = False,
-    gitdbs_config: Optional[str] = None,  # Deprecated
     cache_dir: Optional[str] = None,
 ) -> List[Dict[str, Any]]:
     """Load packages from a configuration file.
@@ -186,7 +185,6 @@ def load_pkgs_from_file(
         config_file: Path to config file (pkg.json, miniature.json, or repotree.json)
         package_names: List of package names to load (None = load all)
         clean: Whether to clean existing target directories
-        gitdbs_config: DEPRECATED
         cache_dir: Cache directory path
 
     Returns:
